@@ -17,7 +17,7 @@ pip install git+https://github.com/xsi-hq/paid-apify-client.git
 ```python
 from paid_apify_client import run_actor
 
-items = run_actor("pdf-to-markdown", {"url": "https://example.com/a.pdf"})
+items = run_actor("pdf-to-markdown", {"urls": ["https://arxiv.org/pdf/1706.03762"]})
 ```
 
 The buyer supplies their own Apify token in `APIFY_TOKEN`. The buyer pays on Apify. No Base USDC wallet is required.
