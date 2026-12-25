@@ -39,3 +39,5 @@ Only the 22 Actors in the public catalog are allowed. These paused Actors are re
 ## License
 
 MIT. Copyright (c) 2026 xsi.
+
+Runnable curl, Node and Python examples for each of the 22 Actors: https://github.com/xsi-hq/paid-apify-examples (page: https://xsi-hq.github.io/paid-apify-examples/)
