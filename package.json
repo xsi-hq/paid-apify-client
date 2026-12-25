@@ -1,0 +1,25 @@
+{
+  "name": "paid-apify-client",
+  "version": "1.0.0",
+  "description": "Node client for 22 paid XSI-Ai Apify Actors. The buyer supplies their own Apify token and pays on Apify.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": "./src/index.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xsi-hq/paid-apify-client.git"
+  },
+  "homepage": "https://xsi-ai.com",
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
