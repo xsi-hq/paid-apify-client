@@ -1,11 +1,23 @@
 # paid-apify-client
 
-Small Node client for the 22 public paid XSI-Ai Apify Actors.
+Small Node and Python clients for the 22 public paid XSI-Ai Apify Actors.
 
 Install from GitHub. No npm account is required:
 
 ```bash
 npm install github:xsi-hq/paid-apify-client
+```
+
+Python install from GitHub. No PyPI account is required:
+
+```bash
+pip install git+https://github.com/xsi-hq/paid-apify-client.git
+```
+
+```python
+from paid_apify_client import run_actor
+
+items = run_actor("pdf-to-markdown", {"url": "https://example.com/a.pdf"})
 ```
 
 The buyer supplies their own Apify token in `APIFY_TOKEN`. The buyer pays on Apify. No Base USDC wallet is required.
